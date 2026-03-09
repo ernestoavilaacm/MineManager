@@ -1,0 +1,2 @@
+# MineManager
+Shift Control
